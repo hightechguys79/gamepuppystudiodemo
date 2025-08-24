@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🚽 SkibidiToiletVersePuppy 🐶</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <!-- Landing Page -->
+  <div id="landing-page">
+    <div class="landing-content">
+      <h1 class="game-title">🚽 SkibidiToiletVersePuppy 🐶</h1>
+      <p class="game-subtitle">Help Toilet-bot 3000 and his puppy companion collect bones and avoid obstacles!</p>
+      <div class="game-features">
+        <div class="feature">🎮 Easy Controls - Just click or press space to jump!</div>
+        <div class="feature">🐶 Cute Puppy Companion - Follows you everywhere!</div>
+        <div class="feature">🧮 Math Challenges - Test your skills every 60 seconds!</div>
+        <div class="feature">🎵 Star Wars Music - Epic background soundtrack!</div>
+      </div>
+      <button id="start-game-btn" class="start-button">🎮 START GAME</button>
+      <div class="controls-hint">
+        <p>🎮 Controls: SPACE or CLICK to jump</p>
+        <p>📱 Mobile friendly with touch controls</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="game-container" class="hidden">
+    <canvas id="game"></canvas>
+    
+    <!-- HUD -->
+    <div id="hud">
+      <div class="score">Score: <span id="score">0</span></div>
+      <div class="bond-meter">
+        <div class="bond-label">Bond Meter</div>
+        <div class="bond-bar">
+          <div class="bond-fill" id="bond-fill"></div>
+        </div>
+        <div class="bond-count" id="bond-count">0/5</div>
+      </div>
+      <div class="math-timer">
+        <div class="timer-label">Next Challenge</div>
+        <div class="timer-countdown" id="math-timer">60s</div>
+      </div>
+      <button id="pause">⏸️</button>
+    </div>
+    
+    <!-- Controls -->
+    <div id="controls">
+      <button id="jump-btn" class="big-button hidden">JUMP</button>
+    </div>
+    
+    <!-- Math Challenge Overlay -->
+    <div id="math-challenge" class="hidden">
+      <div class="math-content">
+        <h2>Level Challenge!</h2>
+        <p class="math-question" id="math-question">What is 5 + 3?</p>
+        <p class="math-progress">Question <span id="math-progress">1</span> of 5</p>
+        <div class="math-feedback" id="math-feedback"></div>
+        <div class="math-answers">
+          <button class="math-answer" data-answer="0" id="answer-0">6</button>
+          <button class="math-answer" data-answer="1" id="answer-1">7</button>
+          <button class="math-answer" data-answer="2" id="answer-2">8</button>
+          <button class="math-answer" data-answer="3" id="answer-3">9</button>
+        </div>
+        <div class="math-result hidden" id="math-result">
+          <h3 id="result-title">Challenge Complete!</h3>
+          <p id="result-message">You got 3 out of 5 correct!</p>
+          <button id="continue-btn" class="math-answer">Continue Game</button>
+          <button id="retry-btn" class="math-answer retry-btn hidden">Try Again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings Panel -->
+    <div id="settings" class="hidden">
+      <h3>Settings</h3>
+      <label><input type="checkbox" id="reduced-motion"> Reduced Motion</label>
+      <label><input type="checkbox" id="big-buttons"> Big Buttons</label>
+      <label><input type="checkbox" id="mute-audio"> Mute Audio</label>
+      <button id="close-settings">Close</button>
+    </div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="bg-music" loop>
+    <source src="./Assets/starwar-bg.m4a" type="audio/mp4">
+  </audio>
+  
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "puppy": {
+    "name": "Byte",
+    "primaryColor": "#FFD166",
+    "accentColor": "#073B4C",
+    "followLag": 0.14,
+    "magnetRadius": 2.25
+  }
+}
